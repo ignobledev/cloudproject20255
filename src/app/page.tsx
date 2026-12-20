@@ -200,7 +200,7 @@ export default function NimbusLabPage() {
           <label>
             OS Image
             <select value={osImage} onChange={(e) => setOsImage(e.target.value)} style={{ display: "block", width: "100%", padding: 6 }}>
-              {NIMBUS_CONFIG.osImages.map((img) => (
+              {NIMBUS_CONFIG.osImages.map((img:string) => (
                 <option key={img} value={img}>{img}</option>
               ))}
             </select>
